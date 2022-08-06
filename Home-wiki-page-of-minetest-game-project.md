@@ -1,10 +1,11 @@
 Welcome to the minetest-game-project wiki!
 
 house building sample picture (ver 0.2)
-![ScreenPicture-20220720-003-revC](https://user-images.githubusercontent.com/12148806/183268485-f878fe37-4f5f-4f66-bfd6-fc0c64e02f56.png)
+![ScreenPicture-20220720-003-revC-smallsize](https://user-images.githubusercontent.com/12148806/183268952-a1c8537d-2e0a-43f9-bf6d-a66f7706130f.png)
+
 
 house design sample picture (ver 0.2)
-![ScreenPicture-20220720-003-revC-DesignText-002](https://user-images.githubusercontent.com/12148806/183268502-2f305f90-7232-4272-a1f4-9f63f10b3e17.png)
+![ScreenPicture-20220720-003-revC-DesignText-002-smallsize](https://user-images.githubusercontent.com/12148806/183268965-ddc12ce3-7951-40da-b408-83e71e8d7e16.png)
 
 by crane zhou on 2022.08.07 (morning)
 
